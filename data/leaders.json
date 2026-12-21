@@ -1,0 +1,22 @@
+{
+    "mechanic": {
+        "enabled": true,
+        "grade": 4,
+        "exact": true
+    },
+    "taxi": {
+        "enabled": true,
+        "grade": 3,
+        "exact": false
+    },
+    "police": {
+        "enabled": true,
+        "grade": 5,
+        "exact": false
+    },
+    "ambulance": {
+        "enabled": true,
+        "grade": 6,
+        "exact": false
+    }
+}

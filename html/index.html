@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div id="hud"></div>
+<div id="panel" class="hidden"></div>
+<div id="toast"></div>
+
+<!-- Frakció admin panel (leader rangok) -->
+<div id="fadmin" class="hidden">
+  <div class="fa-win">
+    <header>
+      <div><h1>Frakció vezetők</h1><p>Állítsd be frakciónként, melyik rangtól számít leadernek (látja a frakció számlát).</p></div>
+      <button id="fa-x" class="fa-x">✕</button>
+    </header>
+    <div class="fa-tools">
+      <input type="text" id="fa-search" placeholder="Frakció keresése...">
+      <label class="fa-chk"><input type="checkbox" id="fa-only"> Csak beállítottak</label>
+      <span id="fa-count"></span>
+    </div>
+    <div id="fa-list" class="fa-list"></div>
+    <footer>
+      <button id="fa-close" class="fa-ghost">Bezárás</button>
+      <button id="fa-save" class="fa-pri">💾 Mentés</button>
+    </footer>
+  </div>
+  <div id="fa-toast">✔ Mentve</div>
+</div>
+<script src="script.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
